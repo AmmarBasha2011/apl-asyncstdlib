@@ -1,0 +1,20 @@
+{
+  "name": "asyncstdlib",
+  "package": "asyncstdlib",
+  "version": "1.0.0",
+  "title": "مكتبة asyncstdlib — مكتبة asyncstdlib للغة APL للغة APL",
+  "description": "مكتبة asyncstdlib للغة APL. كلمات عربية للغة APL تلف حزمة asyncstdlib.",
+  "entry": "asyncstdlib_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "asyncstdlib"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "asyncstdlib"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-asyncstdlib"
+}
