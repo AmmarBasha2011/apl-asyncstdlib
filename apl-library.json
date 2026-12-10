@@ -3,7 +3,7 @@
  "package": "asyncstdlib",
  "version": "1.0.0",
  "title": "مكتبة asyncstdlib للغة APL",
- "description": "مكتبة asyncstdlib للغة APL. كلمات عربية للغة APL تلف حزمة asyncstdlib.",
+ "description": "أدوات asyncio الناقصة بأسماء عربية: تطبيق الدوال، وانتظار العناصر، وفحص التكرارات.",
  "entry": "asyncstdlib_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
